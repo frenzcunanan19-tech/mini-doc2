@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css" >
+  
+    <title>mini docummentation</title>
+</head>
+<body>
+
+    <div class="left">
+    <p><a href="https://api.jquery.com/click/#on-">.click()</a></p><br>
+    <p><a href="https://api.jquery.com/hide/#hide">.hide()</a></p><br>
+    <p><a href="https://api.jquery.com/show/#show">.show()</a></p><br>
+    <p><a href="https://api.jquery.com/toggle/#toggle-duration-complete">.toggle()</a></p><br>
+    <p><a href="https://api.jquery.com/slideDown/#slideDown-duration-complete">.slidedown()</a></p><br>
+    <p><a href="https://api.jquery.com/slideUp/#slideUp-duration-complete">.slideUp()</a></p><br>
+    <p><a href="https://api.jquery.com/slideToggle/#slideToggle-duration-complete">slideToggle()</a></p><br>
+    <p><a href="https://api.jquery.com/fadeIn/#fadeIn-duration-complete">.fadeIn()</a></p><br>
+    <p><a href="https://api.jquery.com/fadeOut/#fadeOut-duration-complete">.fadeOut()</a></p><br>
+    <p><a href="https://api.jquery.com/addClass/#addClass-className">.addClass()</a></p><br>
+    <p><a href="https://api.jquery.com/before/#before-content-content">.before()</a></p><br>
+    <p><a href="https://api.jquery.com/append/#append-content-content">.append()</a></p><br>
+    <p><a href="https://api.jquery.com/val/#val">.val()</a></p><br>
+    <p><a href="https://api.jquery.com/text/#text">.text()</a></p><br>
+    </div>
+    <div class="right"><script src="script.js"></script>
+    <h1>Mini Documentation</h1><br><br>
+          <h1>click</h1><br>
+    <button class="click">.click()</button> 
+<p> The click event is sent to an element when the mouse pointer <br>
+         is over the element,  and the mouse button is pressed and released. <br>
+         Any HTML element can receive this event. For example, consider the HTML:</p><br><br>
+              
+               <h1>HIDE</h1><br>
+          <button class="hide">.hide()</button> 
+          <p class="close">Hides the matched elements. Example: Hiding this paragraph.</p><br><br>
+
+          <h1>SHOW</h1><br>
+          <button class="show">.show()</button> <p>click this button</p>
+          <p class="now">Displays the matched elements. Example: Showing the hidden paragraph here.</p><br><br>
+          
+          <h1>TOGGLE</h1><br>
+          <button class="toggle">.toggle()</button> 
+          <p class="tags"></p>refers to the action of switching between two states, <br>
+          typically on and off, or active and inactive. This is commonly used to dynamically <br>
+          change the appearance or behavior of HTML elements on a webpage in response to user <br>
+          interactions or other events.<br><br>
+
+
+            <h1>SLIDE DOWN</h1><br>
+          <button class="down">.slidedown()</button> 
+          <p>The .slideDown() method animates the height of the matched elements. <br>
+             This causes lower parts of the page to slide down, making way for the revealed items.</p><br>
+          <img src="ajax.png" class="slidedown" style="display: none;"> <br><br>
+         
+              <h1>SLIDE UP</h1><br>
+          <button class="up">.slideup()</button> 
+          <p>The .slideUp() method animates the height of the matched elements. <br>
+            This causes lower parts of the page to slide up, appearing to conceal the items. <br>
+             Once the height reaches 0 (or, if set, to whatever the CSS min-height property is),<br>
+              the display style property is set to none to ensure that the element no longer affects <br>
+              the layout of the page.</p>
+
+              <img src="c-sharp.png" class="slideup"> <br><br>
+
+         <h1>SLIDE TOGGLE</h1><br>
+          <button class="slidetoggle">.slidetoggle()</button> 
+          <p>The .slideToggle() method animates the height of the matched elements. <br>
+            This causes lower parts of the page to slide up or down, appearing to reveal <br>
+            or conceal the items. </p><br>
+           <img src="codeigniter.png" class="slide"><br><br>
+
+           <h1>FADE IN</h1><br>
+          <button class="fadein">.fadein()</button> 
+          <p>The .fadeIn() method animates the opacity of the matched elements. <br>
+             It is similar to the .fadeTo() method but that method does not unhide <br>
+              the element and can specify the final opacity level.</p><br>
+           <img src="c-sharp.png" class="fade" style="display: none;"> <br> <br>
+
+             <h1>FADE OUT</h1><br>
+          <button class="fadeout">.fadeOut()</button> 
+          <p>The .fadeOut() method animates the opacity of the matched elements. <br>
+             Once the opacity reaches 0, the display style property is set to none, <br>
+             so the element no longer affects the layout of the page.</p><br>
+         <img src="c-sharp.png"  class="out"><br> <br>
+
+             <h1>ADD CLASS</h1><br>
+        
+          <p>Before jQuery version 1.12/2.2, the .addClass() <br>
+             method manipulated the className property of the selected elements, <br>
+              not the class attribute. Once the property was changed, it was the browser <br>
+               that updated the attribute accordingly.</p><br>
+               
+
+                  <h1>BEFORE</h1><br>
+         
+          <p>The .before() and .insertBefore() methods perform the same task. <br>
+             The major difference is in the syntax—specifically, in the placement of the content  <br>
+             and target. With .before(), the content to be inserted comes from the method's argument:  <br>
+              $(target).before(contentToBeInserted). With .insertBefore(), on the other hand, the content  <br>
+              precedes the method and is inserted before the target, which in turn is passed as the .insertBefore() method's argument: <br>
+               $(contentToBeInserted).insertBefore(target).</p><br><br>
+                 
+
+
+               <h1>APPEND</h1><br>
+          <p>The .append() method inserts the specified content as the last <br>
+             child of each element in the jQuery collection (To insert it as the first child, <br>
+             use .prepend()).</p><br><br>
+
+        
+          <h1>VAL</h1><br>
+          <p>The .val() method is primarily used to get the values of form elements <br>
+            such as input, select and textarea. When called on an empty collection, it returns undefined.</p><br><br>
+
+            <h1>TEXT</h1><br>
+          <p>The .text() method should not be used on form inputs or scripts. <br>
+             To set or get the text value of input or textarea elements, <br>
+             use the .val() method. To get the value of a script element, <br>
+             use the .html() method..</p><br><br>
+       
+    </div>
+</body>
+</html>

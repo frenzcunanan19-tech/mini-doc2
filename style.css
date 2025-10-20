@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(18, 101, 196);
+}
+
+.left {
+    background-color: white;
+    line-height: 30px;
+  width: 70px;
+  height: 1300px;
+  padding: 20px;
+  margin-right: 180px;
+  padding-right: 58px;
+  padding-top: 30px;
+  margin-left: 150px;
+  margin-top: 150px;
+  border-right: solid #000;
+  border-radius: 6px;
+}
+.right{
+  background-color: #fff;
+  text-align: center;
+   font-size: 15px; 
+   font-family: Arial, sans-serif;
+  color: #000;
+  padding-bottom: 200px;
+ margin-left: 300px;
+ margin-top: -1350px;
+ padding-left: 20px;
+ border-radius: 6px;
+  height: 3530px;
+  border: 1px solid #ccc;
+}
+.now{
+    display: none;
+}
+.tags{
+    display: none;
+}
